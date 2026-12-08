@@ -1,6 +1,6 @@
 module github.com/reqfleet/engine-adapters
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/prometheus/client_golang v1.23.2

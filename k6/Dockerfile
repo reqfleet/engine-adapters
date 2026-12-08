@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 ARG K6_VERSION=v2.3.0
 ARG ENGINE_SDK_VERSION=v0.6.0
-FROM --platform=$BUILDPLATFORM golang:1.26.11-bookworm AS build
+FROM --platform=$BUILDPLATFORM golang:1.26.12-bookworm AS build
 ARG TARGETOS
 ARG TARGETARCH
 ARG ENGINE_SDK_VERSION
